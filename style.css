@@ -1,0 +1,92 @@
+/* Reset e Variáveis de Tema */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --cor-fundo: #f4f6f8;
+  --cor-cartao: #ffffff;
+  --cor-texto: #1a1a1a;
+  --cor-primaria: #2563eb;
+  --cor-borda: #e2e8f0;
+}
+
+/* Passo 4: Classe de Tema Escuro */
+body.modo-escuro {
+  --cor-fundo: #0f172a;
+  --cor-cartao: #1e293b;
+  --cor-texto: #f8fafc;
+  --cor-primaria: #38bdf8;
+  --cor-borda: #334155;
+}
+
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+  background-color: var(--cor-fundo);
+  color: var(--cor-texto);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 2rem;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+header {
+  width: 100%;
+  max-width: 450px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+.cartao-perfil {
+  background-color: var(--cor-cartao);
+  border: 1px solid var(--cor-borda);
+  border-radius: 12px;
+  padding: 2rem;
+  width: 100%;
+  max-width: 450px;
+  text-align: center;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+/* Desafio 1: Estilização da foto com transição suave */
+#foto-perfil {
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 1rem;
+  border: 3px solid var(--cor-primaria);
+  transition: transform 0.2s ease-in-out;
+}
+
+.habilidades {
+  margin: 1.5rem 0;
+  text-align: left;
+}
+
+.habilidades ul {
+  list-style: none;
+  margin-top: 0.5rem;
+}
+
+.habilidades li {
+  padding: 0.25rem 0;
+}
+
+.btn-contato, #btn-tema {
+  display: inline-block;
+  background-color: var(--cor-primaria);
+  color: #ffffff;
+  padding: 0.6rem 1.2rem;
+  border-radius: 6px;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+}
